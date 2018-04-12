@@ -7,5 +7,11 @@ Det som var svårt att göra var att tänka efter att hitta en många till mång
  
 ### vad ska jag göra nästa gång?
 Till nästa lektion tänkte jag att börja koda och skapa min databas
- 
+# 12-04-2018
+### vad har jag gjort?
+Idag jag lyckades att fixa login systemet jag kunde inte jobba vidare på grund av att all min kod var borta när startade jag datorn idag.  
+### vad var svårt? /vad hade jag problem med ?
+Det som var svårt idag var att hantera databasen så att det skulle fungera. Det som jag hade problem idag var att jag hade Null på mina element i databasen och jag löste den genom att ta bort Null från databasen. 
+### vad ska jag göra nästa gång?
+Till nästa lektion tänker jag vill jobba med att göra själva chattrummet.
 
