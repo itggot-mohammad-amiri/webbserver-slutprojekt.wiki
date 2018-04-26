@@ -15,3 +15,10 @@ Det som var svårt idag var att hantera databasen så att det skulle fungera. De
 ### vad ska jag göra nästa gång?
 Till nästa lektion tänker jag vill jobba med att göra själva chattrummet.
 
+### 18-04-26
+vad har jag gjort?
+Det som jag har gjort idag var att jag började skriva jobba med websocket och blev nästan klar med den.    
+### vad var svårt? /vad hade jag problem med ?
+Att använda av websocket samt använda dynamisk rout som inte fungerar.
+### vad ska jag göra nästa gång?
+tills nästa gång tänker jag att lösa problemet jag fick med dynamisk rout och websocket. 
