@@ -7,21 +7,28 @@ Det som var svårt att göra var att tänka efter att hitta en många till mång
  
 ### vad ska jag göra nästa gång?
 Till nästa lektion tänkte jag att börja koda och skapa min databas
-# 12-04-2018
+# 18-04-12
 ### vad har jag gjort?
-Idag jag lyckades att fixa login systemet jag kunde inte jobba vidare på grund av att all min kod var borta när startade jag datorn idag.  
+Idag jag lyckades att fixa login och ut systemet jag kunde inte jobba vidare på grund av att all min kod var borta när startade jag datorn idag därför började jag o hela arbetet .  
 ### vad var svårt? /vad hade jag problem med ?
 Det som var svårt idag var att hantera databasen så att det skulle fungera. Det som jag hade problem idag var att jag hade Null på mina element i databasen och jag löste den genom att ta bort Null från databasen. 
 ### vad ska jag göra nästa gång?
 Till nästa lektion tänker jag vill jobba med att göra själva chattrummet.
-
+### 18-04-19
+### vad har jag gjort?
+Jag var sjuk denna lektionen så därför jobbade jag hemifrån. 
+Jag jobbade med ER diagrammet och samt gjorde en skiss på hemsidan.
+### vad var svårt? /vad hade jag problem med ? 
+Jag fick inte något problem under denna dagen som jag jobbade med ER diagrammet. 
+### vad ska jag göra nästa gång?  
+Till Nästa gång tänker jag att hitta någon väg att börja skriva kod på chatten. 
 ### 18-04-26
 vad har jag gjort?
-Det som jag har gjort idag var att jag började skriva jobba med websocket och blev nästan klar med den.    
+Det som jag har gjort idag var att jag började skriva jobba med websocket och jag kollade igenom koden i websocket att hur detta fungerar och det tog lite tid för att förstå exakt hur fungerade koden.     
 ### vad var svårt? /vad hade jag problem med ?
-Att använda av websocket samt använda dynamisk route som inte fungerar.
+Att använda av websocket och en kod som var lite avancerad var en uppmaning som tog tid att förstå och sedan kunna använda den på den bästa sätt var svårt.
 ### vad ska jag göra nästa gång?
-tills nästa gång tänker jag att lösa problemet jag fick med dynamisk rout och websocket. 
+tills nästa gång tänker jag att jobba med websocket och förstå hur exakt den fungerar. 
 
 ### 18-05-03
 vad har jag gjort?
