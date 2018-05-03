@@ -19,6 +19,13 @@ Till nästa lektion tänker jag vill jobba med att göra själva chattrummet.
 vad har jag gjort?
 Det som jag har gjort idag var att jag började skriva jobba med websocket och blev nästan klar med den.    
 ### vad var svårt? /vad hade jag problem med ?
-Att använda av websocket samt använda dynamisk rout som inte fungerar.
+Att använda av websocket samt använda dynamisk route som inte fungerar.
 ### vad ska jag göra nästa gång?
 tills nästa gång tänker jag att lösa problemet jag fick med dynamisk rout och websocket. 
+
+### 18-05-03
+vad har jag gjort?
+Det som jag arbetade med var att jag har gjort under denna lektionen var att jag jobbade med att skapa en tabell message för att spara all meddelande som användarna skriver. Det hjälper att skapa en många till många relation där all användare kan se på all meddelandena.        
+### vad var svårt? /vad hade jag problem med ?
+Det som jag tänkte på att skapa flera chattrum men det som var problem var att websocket hade bara en chattrum där all kan skriva sina chattar.
+
